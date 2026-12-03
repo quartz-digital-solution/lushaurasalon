@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lush-aura-salon.sabithsalahkp.chatgpt.site/sitemap.xml
